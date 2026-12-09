@@ -1,0 +1,53 @@
+{
+  "name": "Tattoos",
+  "slug": "tattoos",
+  "fields": [
+    {
+      "id": "title",
+      "name": "title",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "subtitle",
+      "name": "subtitle",
+      "type": "text"
+    },
+    {
+      "id": "alt",
+      "name": "alt",
+      "type": "text"
+    },
+    {
+      "id": "image",
+      "name": "image",
+      "type": "image",
+      "required": true
+    },
+    {
+      "id": "primaryCategory",
+      "name": "primaryCategory",
+      "type": "text"
+    },
+    {
+      "id": "primarySlug",
+      "name": "primarySlug",
+      "type": "text"
+    },
+    {
+      "id": "categorySlugs",
+      "name": "categorySlugs",
+      "type": "tags"
+    },
+    {
+      "id": "placement",
+      "name": "placement",
+      "type": "text"
+    },
+    {
+      "id": "excerpt",
+      "name": "excerpt",
+      "type": "textarea"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "defaultLocale": "uk",
+  "locales": [
+    {
+      "code": "uk",
+      "label": "Українська",
+      "direction": "ltr"
+    }
+  ]
+}

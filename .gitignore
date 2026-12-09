@@ -1,0 +1,12 @@
+.revyme/local/
+.revyme/tmp/
+**/*.tmp.*
+**/.lock-*
+node_modules/
+.next/
+out/
+.env
+.env.local
+.env.*.local
+.DS_Store
+Thumbs.db
